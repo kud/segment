@@ -23,8 +23,6 @@ jobs:
       - run: npm ci
       # Changesets publishes each changed workspace over OIDC. No NPM_TOKEN, no
       # --provenance — the id-token permission above is what npm trusts.
-      - uses: changesets/action@v1
+      - uses: changesets/action@v2
         with:
-          publish: npm run release
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          publish-script: npm run release
