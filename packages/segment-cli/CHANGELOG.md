@@ -1,5 +1,18 @@
 # @kud/segment-cli
 
+## 0.3.0
+
+### Minor Changes
+
+- 5b13540: Upgrade to commander 15 and chalk 6. Node 22.12 or later is now required.
+
+### Patch Changes
+
+- f5ad8ad: Upgrade to Ink 8 and React 19.3. `@kud/segment-ink` keeps accepting Ink 7 or 8 as a peer; the CLI now ships on Ink 8.
+- Updated dependencies [e051d36]
+- Updated dependencies [f5ad8ad]
+  - @kud/segment-ink@0.1.2
+
 ## 0.2.1
 
 ### Patch Changes
